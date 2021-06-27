@@ -39,6 +39,8 @@ You will can change the keyboard used by default easily.
 
 ![ekh10](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh10.png)
 
+![ekh11](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh11.png)
+
 
 THE MAPPING
 ------------
