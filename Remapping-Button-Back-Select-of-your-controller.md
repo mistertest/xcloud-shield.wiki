@@ -74,6 +74,9 @@ Change the scan code:
 Click on "Change" and it will say you to push a button.
 Push the select Button of your controller, that we want remapping to the Game select button.
 You will see the scan Code of your controller (get it in mind) in the field.
+My scancode is "314" on my Xbox serie x controller. 
+It will be something else with a different controller 
+and i can't confirm that you'll have the same scancode with the same xbox controller seriex x.  
 
 
 ![ekh4](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh4.png)
