@@ -25,6 +25,8 @@ link of apk
 You'll have just to enable it like this and select it to be the default keyboard used.
 ![ekh9](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh9.png)
 
+![ekh8](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh8.png)
+
 
 
 3 - Making a "Quick Settings" to the keyboard settings
