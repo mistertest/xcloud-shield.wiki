@@ -16,7 +16,8 @@ FIRST STEPS
 -------------
 
 1 - Download the apk from the depot here
-link of apk
+
+https://github.com/mistertest/devtest/blob/master/EKH_External_Keboard_Helper.apk
 
 2 - Install it with all permissions enabled.
 
