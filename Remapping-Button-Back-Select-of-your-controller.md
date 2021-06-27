@@ -73,12 +73,15 @@ Change the scan code:
 Click on "Change" and it will say you to push a button.
 Push the select Button of your controller, that we want remapping to the Game select button.
 You will see the scan Code of your controller (get it in mind) in the field.
-*image
+
+
+![ekh4](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh4.png)
 
 Now you'll have enabled the "keycode" and change it for acting like "Game button select" in the select field.
 Now after that you can click the save button.
-*image
 
+![ekh4](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh6.png)
+![ekh4](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh5.png)
 
 Now you can see your mapping key in the bottom of the list of items.
 *image 
