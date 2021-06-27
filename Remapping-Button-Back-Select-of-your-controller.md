@@ -50,7 +50,20 @@ Change the scan code:
 
 Click on "Change" and it will say you to push a button.
 Push the select Button of your controller, that we want remapping to the Game select button.
-You will see the scan Code of your controller in the field.
+You will see the scan Code of your controller (get it in mind) in the field.
+*image
+
+Now you'll have enabled the "keycode" and change it for acting like "Game button select" in the select field.
+Now after that you can click the save button.
+*image
+
+
+Now you can see your mapping key in the bottom of the list of items.
+*image 
+If it's not the good scan code reedit it and save it. 
+
+The mapping is effective and if the 
+
 
 
 
