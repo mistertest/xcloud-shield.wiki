@@ -64,7 +64,9 @@ go to Advanced settings-> Customise Keyboard Mapping -> Click to first item "Bac
 ![ekh2](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh2.png)
 
 You'll see this view 
-*Image 
+
+
+![ekh3](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh3.png)
 
 Change the scan code: 
 
