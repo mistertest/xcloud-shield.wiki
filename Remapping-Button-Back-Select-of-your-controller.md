@@ -40,7 +40,20 @@ Now, you'll have to concretely remap the select button of your controller.
 For this you'll have to get your controller connected by bluetooth or usb of course.
 
 Now go to the settings of " External Keyboard Helper Pro" (we call him EKHP now).
-go to advanced settings-> Custom aencement ->Add new affectation
+go to Advanced settings-> Customise Keyboard Mapping -> Click to first item "Back"
+*image
+
+You'll see this view 
+*Image 
+
+Change the scan code: 
+
+Click on "Change" and it will say you to push a button.
+Push the select Button of your controller, that we want remapping to the Game select button.
+You will see the scan Code of your controller in the field.
+
+
+
 
 
 
