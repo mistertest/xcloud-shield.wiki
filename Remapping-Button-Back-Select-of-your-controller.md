@@ -68,6 +68,10 @@ The mapping is now effective and if the EKHP is the selected keyboard by default
 After using xcloud you can come back to the original keyboard selected by default. 
 Just remember to click to your new "Quick Access" for this changements. 
 
+
+ENJOY IT
+----------
+
 You'll be happy to enjoy the "select menu"  now. Enjoy it!
 
 
