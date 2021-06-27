@@ -61,6 +61,8 @@ go to Advanced settings-> Customise Keyboard Mapping -> Click to first item "Bac
 
 ![ekh1](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh1.png)
 
+![ekh2](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh2.png)
+
 You'll see this view 
 *Image 
 
