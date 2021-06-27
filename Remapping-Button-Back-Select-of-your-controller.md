@@ -62,7 +62,14 @@ Now you can see your mapping key in the bottom of the list of items.
 *image 
 If it's not the good scan code reedit it and save it. 
 
-The mapping is effective and if the 
+The mapping is now effective and if the EKHP is the selected keyboard by default, the back button will be acting like a real select button in game.
+
+
+After using xcloud you can come back to the original keyboard selected by default. 
+Just remember to click to your new "Quick Access" for this changements. 
+
+You'll be happy to enjoy the "select menu"  now. Enjoy it!
+
 
 
 
