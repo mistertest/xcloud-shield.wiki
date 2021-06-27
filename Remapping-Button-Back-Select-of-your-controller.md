@@ -53,6 +53,9 @@ Now, you'll have to concretely remap the select button of your controller.
 For this you'll have to get your controller connected by bluetooth or usb of course.
 
 Now go to the settings of " External Keyboard Helper Pro" (we call him EKHP now).
+
+![ekh7](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh7.png)
+
 go to Advanced settings-> Customise Keyboard Mapping -> Click to first item "Back"
 *image
 
