@@ -37,6 +37,9 @@ Now, you have the quick access of keybord on the top of your side menu settings.
 You will can change the keyboard used by default easily.
 
 
+![ekh10](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh10.png)
+
+
 THE MAPPING
 ------------
 
