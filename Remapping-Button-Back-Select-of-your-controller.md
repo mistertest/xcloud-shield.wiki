@@ -57,7 +57,9 @@ Now go to the settings of " External Keyboard Helper Pro" (we call him EKHP now)
 ![ekh7](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh7.png)
 
 go to Advanced settings-> Customise Keyboard Mapping -> Click to first item "Back"
-*image
+
+
+![ekh1](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh1.png)
 
 You'll see this view 
 *Image 
