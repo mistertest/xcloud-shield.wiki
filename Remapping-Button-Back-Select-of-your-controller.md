@@ -22,7 +22,9 @@ link of apk
 
 
 3 - Active the Virtual keyboard in keyboards setting
-You'll have just to enable it like this and select it to be the default keyboard used.
+You'll have just to enable it like this 
+and select it to be the default keyboard used.
+
 ![ekh9](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh9.png)
 
 ![ekh8](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh8.png)
