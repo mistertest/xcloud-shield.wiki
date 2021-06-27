@@ -21,9 +21,10 @@ link of apk
 2 - Install it with all permissions enabled.
 
 
-3 - Active the Virtual keyboard in keyboards setting
+3 - Active the Virtual keyboard in keyboards setting.
+
 You'll have just to enable it like this 
-and select it to be the default keyboard used.
+and select it to be the "default keyboard" used.
 
 ![ekh9](https://raw.githubusercontent.com/mistertest/devtest/master/img/ekh9.png)
 
