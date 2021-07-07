@@ -1,1 +1,1 @@
-add fucion stadia and geforce now, please :(
+Xcloud Wiki
