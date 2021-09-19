@@ -4,5 +4,5 @@
 
 https://github.com/mistertest/devtest/wiki/Remapping-Button-Back-Select-of-your-controller
 
-# QUICK ACCESS KEYBOARD SETTINGS FROM REMOTE
+# QUICK ACCESS REMOTE BUTTON (Mapping)
 https://github.com/mistertest/xcloud-shield/wiki/Quick-acces-to-Keyboard-settiing-from-remote
