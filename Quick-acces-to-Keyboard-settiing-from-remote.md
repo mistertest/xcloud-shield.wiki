@@ -1,0 +1,1 @@
+Here i will explain how you can have access quickly to the keyboard setting by pressing the settings button on the remote of the shield tv.
