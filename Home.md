@@ -6,3 +6,7 @@ https://github.com/mistertest/devtest/wiki/Remapping-Button-Back-Select-of-your-
 
 # QUICK ACCESS REMOTE BUTTON (Mapping)
 https://github.com/mistertest/xcloud-shield/wiki/QUICK-ACCESS-REMOTE-BUTTON-(Mapping)
+
+
+# IMPROVE BLUETOOTH IPUT LAG
+https://github.com/mistertest/xcloud-shield/wiki/Improve-Bluetooth-performance-and-input-lag
