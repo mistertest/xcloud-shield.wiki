@@ -5,7 +5,7 @@
 https://github.com/mistertest/xcloud-shield/wiki/1---Remapping-Button-Back-Select-of-your-controller
 
 # 2 - QUICK ACCESS REMOTE BUTTON (Remapping)
-https://github.com/mistertest/xcloud-shield/wiki/QUICK-ACCESS-REMOTE-BUTTON-(Mapping)
+https://github.com/mistertest/xcloud-shield/wiki/2---QUICK-ACCESS-REMOTE-BUTTON-(Mapping)
 
 
 # 3 - IMPROVE BLUETOOTH PERFORMANCE AND INPUT LAG
