@@ -9,4 +9,4 @@ https://github.com/mistertest/xcloud-shield/wiki/2---QUICK-ACCESS-REMOTE-BUTTON-
 
 
 # 3 - IMPROVE BLUETOOTH PERFORMANCE AND INPUT LAG
-https://github.com/mistertest/xcloud-shield/wiki/Improve-Bluetooth-performance-and-input-lag
+https://github.com/mistertest/xcloud-shield/wiki/3-Improve-Bluetooth-performance-and-input-lag
