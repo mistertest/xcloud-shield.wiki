@@ -5,7 +5,6 @@ Perhaps, with this trick you'll have a better experience in game with Xcloud Bet
 
 **Unlocking the Developer Mode**
 
-In order to debug with Nsight Tegra, you need to put your Android device in Developer Mode. With newer versions of Android (Android version 4.1 and higher), there is a new way to get to the developer options.
 
 Go to Settings -> Infos 
 And tap many times to the build version for display the developer mode.
@@ -19,6 +18,6 @@ After that search this feature :
 
 Choose the last version and validate.
 
-You can now test in your games the results, for me i feel a positive effect.
+You can now test in your games the results, for me I feel a positive effect.
 
 
