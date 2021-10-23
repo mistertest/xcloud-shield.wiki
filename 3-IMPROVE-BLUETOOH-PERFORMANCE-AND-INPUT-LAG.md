@@ -9,7 +9,7 @@ Perhaps, with this trick, you'll have a better experience in game with Xcloud Be
 
 Go to Settings -> Infos 
 
-And tap many times to the build version for display the "Developer mode".<br>
+And tap many times to the "build version" for display the "Developer mode".<br>
 Go to the developer mode section.
 
 
