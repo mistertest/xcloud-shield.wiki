@@ -1,5 +1,5 @@
 I will explain here how to quickly access to the keyboard settings, <br>
-by pressing the settings button on the TV shield remote control.
+by pressing the settings button on the shield TV remote control.
 
 **Settings> Remotes and Accessories > SHIELD Accessories > Customize Quick Settings Button >**  
 
