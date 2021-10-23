@@ -18,8 +18,7 @@ Go to the developer mode section.
 After that search this feature :
 "AVRCP” and  “Bluetooth AVRCP version”.
 
-Choose the last version and validate.
-
+Choose the last version and validate.<br>
 You can now test in your games the results, it's working well for me.
 
 
