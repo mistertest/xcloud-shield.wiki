@@ -1,5 +1,6 @@
-I will explain here how you can improve the performance of the bluetooth globally and certainly the "Input lag" with bluetooth controllers.
-Perhaps, with this trick you'll have a better experience in game with Xcloud Beta.
+I will explain here, how you can improve the performance
+of the bluetooth globally and certainly the "Input lag" with bluetooth controllers.
+Perhaps, with this trick, you'll have a better experience in game with Xcloud Beta.
 
 **You'll need to eanble the developers mode in the shield**
 
@@ -7,7 +8,7 @@ Perhaps, with this trick you'll have a better experience in game with Xcloud Bet
 
 
 Go to Settings -> Infos 
-And tap many times to the build version for display the developer mode.
+And tap many times to the build version for display the "Developer mode".
 Go to the developer mode section.
 
 
@@ -18,6 +19,6 @@ After that search this feature :
 
 Choose the last version and validate.
 
-You can now test in your games the results, for me I feel a positive effect.
+You can now test in your games the results, it's working well for me.
 
 
