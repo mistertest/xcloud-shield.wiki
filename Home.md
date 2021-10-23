@@ -1,7 +1,7 @@
 # Welcome to the Xcloud Beta App Wiki.
 
-# 1 - REMAPPING THE BUTON BACK/SELECT
-https://github.com/mistertest/xcloud-shield/wiki/1-REMAPING-BUTTON-BACK-SELECT-OF-YOUR-CONTROLLER
+# 1 - [Remapping the button Back/select](https://github.com/mistertest/xcloud-shield/wiki/1-Remapping-button-Back-Select-of-your-controller)
+
 
 # 2 - QUICK ACCESS REMOTE BUTTON (Remapping)
 https://github.com/mistertest/xcloud-shield/wiki/2-QUICK-ACCESS-REMOTE-BUTTON-(Mapping)
