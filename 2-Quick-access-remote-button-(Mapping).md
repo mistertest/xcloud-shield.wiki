@@ -9,5 +9,6 @@ by pressing the settings button on the shield TV remote control.
 Choose "Long press" method and choose the "keyboard" settings. 
 
 After that, wherever you are , 
-you can call directly the Keyboard setting (by a long press on the setting button) for enable the EKH 
+you can call directly the Keyboard setting 
+(by a long press on the setting button) for enable the EKH 
 like explain precedently.
