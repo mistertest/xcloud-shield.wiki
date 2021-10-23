@@ -3,8 +3,16 @@ by pressing the settings button on the TV shield remote control.
 
 **Settings> Remotes & Accessories> Customize Settings button.**
 
+| Tables   |      Are      |  Cool |
+|----------|:-------------:|------:|
+|   ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/shield-remote.png)       |  left-aligned | $1600 |
+|          |    centered   |   $12 |
+|          | right-aligned |    $1 |
+    
 
-![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/shield-remote.png)
+
+
+
 
 Choose "Long press" method and choose the "keyboard" settings. 
 
