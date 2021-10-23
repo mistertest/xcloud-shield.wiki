@@ -1,13 +1,13 @@
 I will explain here how to quickly access to the keyboard settings, 
 by pressing the settings button on the TV shield remote control.
 
-**Settings> Remotes & Accessories> Customize Settings button.**
 
-| Tables   |      Are      |  Cool |
+
+| The remote  |           |   |
 |----------|:-------------:|------:|
 |   ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/shield-remote.png)       |  left-aligned | $1600 |
-|          |    centered   |   $12 |
-|          | right-aligned |    $1 |
+|          |               |    |
+|          |               |    |
     
 
 
