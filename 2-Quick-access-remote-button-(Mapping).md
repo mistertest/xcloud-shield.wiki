@@ -5,9 +5,9 @@ by pressing the settings button on the TV shield remote control.
 
 | The remote  |           |   |
 |----------|:-------------:|------:|
-|   ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/shield-remote.png)       |  left-aligned | $1600 |
+|   ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/shield-remote.png)       |   | |
 |          |               |    |
-|          |               |    |
+|     **Settings> Remotes & Accessories> Customize Settings button.**                   |
     
 
 
