@@ -8,9 +8,9 @@ Just by pressing the settings button on the shield TV remote control.
 
 <br>
 
-
 ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/button_menu.png) 
 
+<br>
 
 ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/appui_long.png) 
 
