@@ -11,6 +11,9 @@ by pressing the settings button on the shield TV remote control.
 ![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/button_menu.png) 
 
 
+![remote](https://raw.githubusercontent.com/mistertest/xcloud-shield/master/img/appui_long.png) 
+
+
 
 Choose "Long press" method and choose the "keyboard" settings. 
 
