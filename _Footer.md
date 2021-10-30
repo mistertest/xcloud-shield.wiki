@@ -1,1 +1,1 @@
-Xcloud Wiki
+This App is generously created with love by Mistertest, and is totally Free and with no ads and data tracking.
