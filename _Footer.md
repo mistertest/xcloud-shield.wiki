@@ -1,2 +1,2 @@
-This App is generously created with love by Mistertest, and is totally Free and with no ads and data tracking.
-Vous pouvez laisser vos remerciement et donner de votre soutien here : https://github.com/mistertest/xcloud-shield/issues/13
+This App is generously created with love by Mistertest, and is totally Free and with no ads and data tracking.<br>
+You can leave your thanks and give of your support here : https://github.com/mistertest/xcloud-shield/issues/13
